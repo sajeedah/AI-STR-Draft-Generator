@@ -1,0 +1,36 @@
+{
+  "case_id": "STR2025-001",
+  "institution_name": "Money Exchange",
+  "investigator_name": "Mohamed Sajeed",
+  "date_of_preparation": "2025-11-12",
+  "activity_period_start": "2025-10-01",
+  "activity_period_end": "2025-10-31",
+
+  "customer_id": "CUST-9876",
+  "customer_name_or_alias": "Mr. X",
+  "customer_type": "Individual",
+  "occupation_or_business": "Freelance Consultant",
+  "country_of_residence": "UAE",
+  "risk_rating": "Medium",
+  "pep_status": "No",
+  "expected_activity_summary": "Monthly salary credit AED 8,000 + occasional remittances to India",
+
+  "total_transactions_count": "12",
+  "total_value_aed": "AED 594,000",
+  "key_channels": "Cash deposit, Online transfer",
+  "key_countries": "UAE, India",
+  "short_pattern_summary": "12 cash deposits of AED 49,500 within 5 days across multiple branches",
+
+  "flags_selected": "Structuring, Unusual cash activity",
+  "flags_explanation": "Frequent small cash deposits just below threshold within short period",
+
+  "was_customer_contacted": "Yes",
+  "customer_explanation": "Funds from friends pooled for business setup",
+  "explanation_assessment": "Explanation inconsistent; no documentation provided",
+
+  "edd_performed": "Yes, Enhanced Due Diligence conducted",
+  "account_measures": "Monitoring continued; account flagged for review",
+  "internal_approvals_or_escalations": "Escalated to Compliance Manager for STR filing",
+
+  "investigator_view": "Pattern indicative of structuring; recommend STR filing."
+}

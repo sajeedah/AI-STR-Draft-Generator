@@ -1,0 +1,42 @@
+
+CASE METADATA
+Case ID: STR2025-001
+Institution: Licensed Money Exchange
+Investigator: Mohamed Sajeed
+Date of Preparation: 2025-11-15
+Activity Period: 2025-10-01 to 2025-10-31
+
+CUSTOMER PROFILE & RELATIONSHIP
+Customer ID: CUST-9876
+Customer Type: Individual
+Occupation / Business: Freelance Consultant
+Country of Residence: UAE
+Risk Rating: Medium, PEP Status: No
+Expected Activity: Monthly salary credit AED 8,000 + occasional remittances to India
+
+SUMMARY OF SUSPICIOUS ACTIVITY
+During the review period, Mr. X conducted 12 transactions totaling AED 594,000.
+The pattern (12 cash deposits of AED 49,500 within 5 days across multiple branches) is inconsistent with the expected profile and suggests potential Structuring, Unusual Cash Activity.
+Activity occurred via Cash deposit, Online transfer involving UAE, India.
+
+DETAILED DESCRIPTION OF ACTIVITY
+Frequent small cash deposits just below threshold within short period.
+
+CUSTOMER INTERACTION / EXPLANATION
+Customer Contacted: Yes
+Customer Explanation: Funds from friends pooled for business setup.
+Assessment: Explanation inconsistent; no documentation provided.
+
+INTERNAL ACTIONS TAKEN
+EDD: Yes, Enhanced Due Diligence conducted.
+Account Measures: Monitoring continued; account flagged for review.
+Internal Escalation: Escalated to Compliance Manager for STR filing.
+
+INVESTIGATOR'S CONCLUSION
+Pattern indicative of structuring; recommend STR filing.
+
+RECOMMENDATION
+Proceed with STR filing due to activity consistent with structuring behavior.
+
+LIMITATIONS / NOTES
+Draft auto-generated using structured case data for review and editing.
