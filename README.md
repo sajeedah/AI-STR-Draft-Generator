@@ -5,6 +5,10 @@
 
 📌 AI-Assisted STR Draft Generator — Project Overview
 
+## 🚀 Live Demo  
+Try the AI-Assisted STR Draft Generator here:  
+👉 https://regintelai-str-draft-generator.streamlit.app/
+
 This project is a RegTech mini-application designed to help Compliance Investigators prepare the first draft of a Suspicious Transaction Report (STR) using structured case inputs and automated narrative generation.
 
 The tool mimics how modern AML systems assist analysts by:
@@ -154,7 +158,7 @@ I built this tool to:
 
 Mohamed Sajeed
 Compliance Officer | Data & Analytics
-GitHub:
+GitHub:https://github.com/sajeedah
 LinkedIn: www.linkedin.com/in/mohamedsajeed
 
 ## 🚀 Future Enhancements
